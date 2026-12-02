@@ -1,0 +1,13 @@
+{
+  "name": "remote-role-review-n8n",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Review-only public job API workflow with explainable scoring and synthetic offline tests",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.cjs",
+    "build": "node scripts/build-workflow.cjs",
+    "validate": "node scripts/validate-workflow.cjs",
+    "demo": "node scripts/fixture-runner.cjs"
+  }
+}
