@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "0-legal-notice": "SYNTHETIC FIXTURE. These invented jobs are not real Remotive listings.",
+  "jobs": [
+    {"id": 900000001,"title": "Senior React Frontend Engineer (SYNTHETIC)","company_name": "Fictional Cedar Lab","candidate_required_location": "India","url": "https://remotive.com/remote-jobs/software-dev/synthetic-cedar-900000001","description": "<p>Invented fixture: React and Next.js work.</p>","publication_date":"2026-01-01T00:00:00Z"},
+    {"id": 900000002,"title": "Senior Full Stack Engineer (SYNTHETIC)","company_name": "Fictional Maple Lab","candidate_required_location": "Worldwide","url": "https://remotive.com/remote-jobs/software-dev/synthetic-maple-900000002","description": "<p>Invented React role. Verify eligibility.</p>"},
+    {"id": 900000003,"title": "Staff Frontend Engineer (SYNTHETIC)","company_name": "Fictional Birch Lab","candidate_required_location": "","url": "https://remotive.com/remote-jobs/software-dev/synthetic-birch-900000003","description": "Invented Next.js role"},
+    {"id": 900000004,"title": "Senior React Frontend Engineer (SYNTHETIC)","company_name": "Fictional Pine Lab","candidate_required_location": "US only","url": "https://remotive.com/remote-jobs/software-dev/synthetic-pine-900000004","description": "Invented React role"},
+    {"id": 900000005,"title": "Junior React Frontend Engineer (SYNTHETIC)","company_name": "Fictional Oak Lab","candidate_required_location": "Worldwide","url": "https://remotive.com/remote-jobs/software-dev/synthetic-oak-900000005","description": "Invented React role"},
+    {"id": 900000002,"title": "Senior Full Stack Engineer (SYNTHETIC)","company_name": "Fictional Maple Lab","candidate_required_location": "Worldwide","url": "https://remotive.com/remote-jobs/software-dev/synthetic-maple-900000002","description": "Duplicate invented React role"}
+  ]
+}
